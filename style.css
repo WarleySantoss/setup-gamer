@@ -1,0 +1,132 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f0f13; /* Fundo escuro tech */
+    color: #ffffff;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Hero Section */
+.hero {
+    padding: 80px 20px 60px;
+    background: linear-gradient(135deg, #1a1a24 0%, #0f0f13 100%);
+    border-bottom: 2px solid #b829ff; /* Roxo Neon da capa */
+}
+
+.headline {
+    font-size: 2.8rem;
+    color: #b829ff; /* Roxo Neon */
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-weight: 900;
+}
+
+.subheadline {
+    font-size: 1.3rem;
+    color: #cccccc;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+/* Imagem do E-book */
+.ebook-img {
+    max-width: 300px;
+    width: 100%;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(184, 41, 255, 0.3); /* Brilho roxo */
+}
+
+/* Botão de Compra */
+.cta-button {
+    display: inline-block;
+    background-color: #00ff88; /* Verde Neon para contraste e ação */
+    color: #000;
+    font-size: 1.4rem;
+    font-weight: 800;
+    padding: 18px 45px;
+    text-decoration: none;
+    border-radius: 8px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 255, 136, 0.4);
+}
+
+.cta-button:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(0, 255, 136, 0.7);
+}
+
+/* Seção de Benefícios */
+.benefits {
+    padding: 60px 20px;
+    background-color: #15151e;
+}
+
+.benefits h2 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: #ffffff;
+}
+
+.benefit-list {
+    list-style: none;
+    text-align: left;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.benefit-list li {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    padding: 18px;
+    background-color: #1f1f2e;
+    border-radius: 8px;
+    border-left: 5px solid #b829ff; /* Detalhe lateral roxo */
+}
+
+.benefit-list li strong {
+    color: #b829ff;
+}
+
+/* Rodapé */
+.footer {
+    padding: 60px 20px 30px;
+    background-color: #0f0f13;
+}
+
+.footer p {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+}
+
+.footer strong {
+    font-size: 2rem;
+    color: #00ff88;
+}
+
+.copyright {
+    margin-top: 40px;
+    font-size: 0.9rem !important;
+    color: #666;
+}
+
+/* Responsividade para Celulares */
+@media (max-width: 600px) {
+    .headline { font-size: 2rem; }
+    .subheadline { font-size: 1.1rem; }
+    .cta-button { font-size: 1.1rem; padding: 15px 30px; width: 100%; }
+    .benefit-list li { font-size: 1rem; }
+}
